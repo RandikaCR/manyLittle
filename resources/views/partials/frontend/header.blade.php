@@ -53,7 +53,7 @@
                 </button>
 
                 <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
-                    <li><a href="javascript:void(0);">Home</a></li>
+                    <li><a href="{{ url('/') }}">Home</a></li>
                     <li class="dropdown">
                         <a href="#" class="dropdown-toggle" data-toggle="dropdown" >Menu</a>
                         <ul class="dropdown-menu">
