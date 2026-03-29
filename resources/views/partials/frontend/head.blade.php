@@ -3,7 +3,7 @@
 <meta name="csrf-token" content="{{ csrf_token() }}">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Restan - Food & Restaurant HTML Template ">
+<meta name="description" content="Located in Red Hill, Mornington Peninsula, a local bar with casual à la carte menu and restaurant offering modern Asian set dining menu.">
 
 <!-- ========== Page Title ========== -->
 <title>@yield('page_title') :: Many Little</title>
