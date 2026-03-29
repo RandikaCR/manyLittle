@@ -34,7 +34,7 @@
             <div class="row">
                 <div class="col-lg-5 pr-80 pr-md-15 pr-xs-15">
                     <div class="reservation-form light">
-                        <i class="fas fa-utensils"></i>
+                        <i class="mdi mdi-silverware-fork-knife"></i>
                         <h3>Book a table</h3>
                         <form action="#">
                             <div class="row">
@@ -61,7 +61,7 @@
                                 <div class="col-lg-12">
                                     <div class="input-group date date-picker-one">
                                         <input type="text" class="form-control" id="date" placeholder="Date">
-                                        <span class="input-group-addon"><i class="fas fa-calendar-alt"></i></span>
+                                        <span class="input-group-addon"><i class="mdi mdi-calendar-month"></i></span>
                                     </div>
                                 </div>
                             </div>
@@ -267,7 +267,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/1.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.9(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -282,7 +282,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -294,7 +294,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/2.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.2(3.1K)</span>
                                                     </div>
                                                     <div class="price">
@@ -309,7 +309,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -321,7 +321,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/3.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(6.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -336,7 +336,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -348,7 +348,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/4.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>5.0(3.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -363,7 +363,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -375,7 +375,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/5.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.6(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -390,7 +390,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -402,7 +402,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/6.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(5.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -417,7 +417,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -436,7 +436,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/7.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.9(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -451,7 +451,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -463,7 +463,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/8.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.2(3.1K)</span>
                                                     </div>
                                                     <div class="price">
@@ -478,7 +478,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -490,7 +490,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/9.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(6.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -505,7 +505,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -517,7 +517,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/10.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>5.0(3.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -532,7 +532,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -544,7 +544,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/11.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.6(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -559,7 +559,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -571,7 +571,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/12.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(5.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -586,7 +586,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -605,7 +605,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/13.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.9(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -620,7 +620,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -632,7 +632,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/14.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.2(3.1K)</span>
                                                     </div>
                                                     <div class="price">
@@ -647,7 +647,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -659,7 +659,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/15.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(6.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -674,7 +674,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -686,7 +686,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/16.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>5.0(3.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -701,7 +701,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -713,7 +713,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/17.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.6(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -728,7 +728,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -740,7 +740,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/18.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(5.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -755,7 +755,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -774,7 +774,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/19.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.9(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -789,7 +789,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -801,7 +801,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/20.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.2(3.1K)</span>
                                                     </div>
                                                     <div class="price">
@@ -816,7 +816,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -828,7 +828,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/21.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(6.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -843,7 +843,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -855,7 +855,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/22.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>5.0(3.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -870,7 +870,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -882,7 +882,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/23.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.6(5.7K)</span>
                                                     </div>
                                                     <div class="price">
@@ -897,7 +897,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>
@@ -909,7 +909,7 @@
                                                 <img src="{{ asset('assets/frontend/img/menu/24.jpg') }}" alt="Image Not Found">
                                                 <div class="d-flex">
                                                     <div class="food-review">
-                                                        <i class="fas fa-star"></i>
+                                                        <i class="mdi mdi-star"></i>
                                                         <span>4.8(5.5K)</span>
                                                     </div>
                                                     <div class="price">
@@ -924,7 +924,7 @@
                                                     <li>Chili sauce</li>
                                                     <li>Soft Drinks</li>
                                                 </ul>
-                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                                                <a href="javascript:void(0);" class="cart-btn-border"><i class="mdi mdi-cart"></i> Add to Cart</a>
                                             </div>
                                         </div>
                                     </div>

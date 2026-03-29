@@ -1,7 +1,7 @@
 /* Defautl CSS for Blog */
 
 
-/* ============================================================== 
+/* ==============================================================
     # Blog
 =================================================================== */
 
@@ -234,17 +234,17 @@ button.btn:hover::after {
 
 
 
-/* ============================================================== 
+/* ==============================================================
     # Blog Styles
 =================================================================== */
 .blog-area .single-item {
 	margin-bottom: 30px;
 }
 
-.blog-area h1, 
-.blog-area h2, 
-.blog-area h3, 
-.blog-area h5, 
+.blog-area h1,
+.blog-area h2,
+.blog-area h3,
+.blog-area h5,
 .blog-area h6 {
 	font-weight: 600;
 }
@@ -717,7 +717,7 @@ a.button-regular:hover i::after {
 	background: var(--color-primary);
 }
 
-/* ============================================================== 
+/* ==============================================================
     # Breadcrumb Styles
 =================================================================== */
 .breadcrumb-area {
@@ -765,14 +765,14 @@ a.button-regular:hover i::after {
 }
 
 .breadcrumb-area .breadcrumb li::after {
-	content: "\f105";
-	font-family: "Font Awesome 5 Pro";
+	content: "\f0142";
+	font-family: "Material Design Icons";
 	font-weight: 500;
-	right: -5px;
+	right: -10px;
 	position: absolute;
 	line-height: 0;
 	top: 50%;
-	font-size: 14px;
+	font-size: 18px;
 	color: var(--white);
 	margin-top: 2px;
 }

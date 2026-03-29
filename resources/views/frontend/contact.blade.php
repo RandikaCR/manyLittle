@@ -12,7 +12,7 @@
                 <div class="col-lg-12 col-md-12">
                     <h1>Contact Us</h1>
                     <ul class="breadcrumb">
-                        <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                        <li><a href="#"><i class="mdi mdi-home"></i> Home</a></li>
                         <li>Contact</li>
                     </ul>
                 </div>
@@ -102,7 +102,7 @@
                             <div class="row">
                                 <div class="col-lg-12">
                                     <button type="submit" name="submit" id="submit">
-                                        <i class="fa fa-paper-plane"></i> Get in Touch
+                                        <i class="mdi mdi-send"></i> Get in Touch
                                     </button>
                                 </div>
                             </div>

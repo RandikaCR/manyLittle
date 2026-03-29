@@ -71,7 +71,7 @@
                     <div class="f-item newsletter">
                         <form action="#">
                             <input type="email" placeholder="Your Email" class="form-control" name="email">
-                            <button type="submit"> <i class="fas fa-arrow-right"></i></button>
+                            <button type="submit"> <i class="mdi mdi-arrow-right"></i></button>
                         </form>
                     </div>
                     <fieldset>
