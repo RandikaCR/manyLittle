@@ -35,7 +35,7 @@
             <!-- Start Header Navigation -->
             <div class="navbar-header">
                 <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                    <i class="fa fa-bars"></i>
+                    <i class="mdi mdi-menu"></i>
                 </button>
                 <a class="navbar-brand" href="{{ url('/') }}">
                     <img src="{{ asset('assets/common/images/logo-light.png') }}" class="logo logo-display" alt="Logo">
@@ -49,7 +49,7 @@
 
                 <img src="{{ asset('assets/common/images/logo.png') }}" alt="Logo">
                 <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                    <i class="fa fa-times"></i>
+                    <i class="mdi mdi-close"></i>
                 </button>
 
                 <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
